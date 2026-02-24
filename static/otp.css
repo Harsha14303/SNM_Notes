@@ -1,0 +1,56 @@
+.otp-container {
+    background-color: #ffffff;
+    padding: 35px 40px;
+    width: 320px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.otp-container h2 {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.otp-container p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.otp-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.otp-container input:focus {
+    outline: none;
+    border-color: #1976d2;
+}
+
+.otp-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1976d2;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.otp-container button:hover {
+    background-color: #125aa0;
+}
+
+/* Flash message */
+.flash-message {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #d32f2f;
+    font-size: 14px;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+    <link rel="stylesheet" href="/static/uploadfile.css">
+</head>
+
+<body>
+    {% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+     <center> {{ message }}</center>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+    <form method="post" enctype="multipart/form-data">
+        <!-- TO UPLOAD all files we can use encrpted [Multipart/form-data]  -->
+        <input type="file" name="Filedata" placeholder="upload your file"/><br>
+        <button>Upload</button>
+    </form>
+</body>
+</html>

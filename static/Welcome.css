@@ -1,0 +1,81 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Welcome Card */
+.welcome {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+    border: 1px solid #ddd;
+}
+
+/* Heading */
+.welcome h2 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+    font-weight: 600;
+}
+
+/* Paragraph */
+.welcome p {
+    margin-bottom: 25px;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    width: 120px;
+    padding: 10px;
+    margin: 10px 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Register Button */
+a:first-of-type button {
+    background-color: #28a745;
+    color: white;
+}
+
+a:first-of-type button:hover {
+    background-color: #218838;
+}
+
+/* Login Button */
+a:last-of-type button {
+    background-color: #007bff;
+    color: white;
+}
+
+a:last-of-type button:hover {
+    background-color: #0056b3;
+}
+
+/* Flash Message Styling */
+center {
+    color: #ffffff;
+    font-weight: 500;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViewNote</title>
+    <link rel="stylesheet" href="/static/viewnotes.css">
+
+</head>
+
+<body>
+    <section class="mydata">
+        {% with messages = get_flashed_messages() %}
+        {% if messages %}
+        {% for message in messages %}
+        <center> {{ message }}</center>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+   <center> <h2 style="color: blue">{{notesdata[1]}}</h2>   Created at:- {{notesdata[4]}}</center>
+        <label><i class='fa-solid fa-envelope'></i>Title</label>
+        <input type="text" name="title" value="{{notesdata[1]}}" placeholder="" readonly>
+        <label><i class='fa-solid fa-lock'></i>Content</label>
+        <textarea type="text" name="content" placeholder="enter the content" readonly>{{notesdata[2]}}</textarea>
+    </section>
+    </div>
+</body>
+
+</html>

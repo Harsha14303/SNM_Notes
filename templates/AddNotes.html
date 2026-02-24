@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/AddNotes.css">
+
+</head>
+
+<body>
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    {% for message in messages %}
+    <center> {{ message }}</center>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+    <center>
+        <h2>Add Notes</h2>
+    <section class="mydata">
+        <form class="myform" method="post">
+            <label><i class="fa-solid fa-envelope"></i>Title</label>
+            <input type="text" name="title" placeholder="" required />
+            <label><i class="fa-solid fa-lock"></i>Content</label>
+            <textarea name="content" placeholder="" required></textarea>
+            <button class="btn">Submit</button>
+        </form>
+    </section></center>
+</body>
+
+</html>

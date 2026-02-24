@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="/static/register.css">
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+     <center> {{ message }}</center>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+<style>
+    input{
+        display: flex;
+        column-gap: 10px;
+    }
+</style>
+<body>
+    <div class="register">
+        <form method="post">
+            <center>
+            <h2>Register</h2>
+
+            <input type="text" name="uname" placeholder="Enter your name" required><br>
+            <input type="email" name="uemail" placeholder="Enter your email" required><br>
+            <input type="password" name="upassword" placeholder="Password" required><br>
+
+            <button type="submit">Submit</button></center>
+        </form>
+    </div>
+
+</body>
+</html>

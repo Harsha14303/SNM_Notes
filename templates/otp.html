@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+     <center> {{ message }}</center>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+<style>
+  input{
+    display: flex;
+    columns: 10px;
+  }
+</style>
+<body><center>
+    <form method="post">
+        <input type="text" name="userotp" placeholder="enter otp">
+        <button>verify</button>
+
+    </form></center>
+</body>
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+      <p class="flash-message">{{ message }}</p>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<div class="otp-container">
+    <h2>OTP Verification</h2>
+    <p>Enter the OTP sent to your email</p>
+
+    <form method="post">
+        <input type="text" name="userotp" placeholder="Enter OTP" required>
+        <button type="submit">Verify</button>
+    </form>
+</div>
+
+</body>
+</html> -->

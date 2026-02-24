@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="/static/Welcome.css">
+    
+    
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+     <center> {{ message }}</center>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+<body>
+    <center>
+    <div class="welcome" style="border-color: black;">
+        
+        <h2 style="margin-bottom:20px;color:blue;">Welcome to the SNM-APP</h2>
+        <p style="margin-bottom: 8px;color: black;font-size: 18px;">Sign-in to use SNM-APP</p>
+        
+        <a href="{{url_for('register')}}"><button>Register</button></button></a>
+          <a href="{{url_for('login')}}"><button>Login</button></a></center>
+    </div>
+</body>
+</html>

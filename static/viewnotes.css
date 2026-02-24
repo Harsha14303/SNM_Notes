@@ -1,0 +1,83 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+
+/* Flash messages */
+center {
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #2c7be5;
+    font-weight: 500;
+}
+
+/* Main container */
+.mydata {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Labels */
+.mydata label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Icons inside labels */
+.mydata label i {
+    margin-right: 8px;
+    color: #2c7be5;
+}
+
+/* Input & textarea */
+.mydata input,
+.mydata textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f9fafb;
+    color: #333;
+    resize: none;
+}
+
+/* Textarea height */
+.mydata textarea {
+    min-height: 160px;
+}
+
+/* Read-only style */
+.mydata input[readonly],
+.mydata textarea[readonly] {
+    cursor: not-allowed;
+}
+
+/* Extra info text (like {{notesdata[4]}}) */
+.mydata > :first-child:not(label) {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 10px;
+}
